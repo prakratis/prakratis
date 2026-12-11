@@ -6,8 +6,6 @@ Mostly backends, mostly figuring things out.
 ### Stack
 Python • FastAPI • C++ • REST APIs
 
-### Focus
-DSA • Competitive Programming • Low-Level Design
 
 
 
