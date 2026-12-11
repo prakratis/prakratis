@@ -3,7 +3,7 @@
 
 Software Engineer focused on high-performance internal systems and secure asynchronous architectures.
 
----
+
 
 
                          
